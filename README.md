@@ -1,0 +1,2 @@
+# 4-BIT-COMPARATOR
+To implement the 4-Bit COMPARATOR
